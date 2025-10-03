@@ -1,0 +1,124 @@
+.offset-l-1 {
+    margin-left: 8.33333333%;
+}
+
+.offset-l-2 {
+    margin-left: 16.66666667%;
+}
+
+.offset-l-3 {
+    margin-left: 25%;
+}
+
+.offset-l-4 {
+    margin-left: 33.33333333%;
+}
+
+.offset-l-5 {
+    margin-left: 41.66666667%;
+}
+
+.offset-l-6 {
+    margin-left: 50%;
+}
+
+.offset-l-7 {
+    margin-left: 58.33333333%;
+}
+
+.offset-l-8{
+    margin-left: 66.66666667%;
+}
+
+.offset-l-9 {
+    margin-left: 75%;
+}
+
+.offset-l-10 {
+    margin-left: 83.33333333%;
+}
+
+.offset-l-11 {
+    margin-left: 91.66666667%;
+}
+.layoutbody{overflow:hidden !important;}
+.navbar-header{margin-right: 12px !important;}
+.iframebody{padding: calc(0px + 24px) calc(24px / 2) 60px calc(24px / 2);}
+.footer{left:0 !important;}
+.layui-form-danger{border:1px solid #FF5722 !important;}
+.layui-form input[type=checkbox].form-check-input {display:inline-block !important;}
+div.required label:after {content: " *";color: red;}
+.help-block{width: 100%;margin-top: 0.25rem;font-size: 80%;color: #f46a6a;}
+.mt5{margin-top:5px;}
+.mt10{margin-top:10px;}
+.pdt10{padding-top:10px;}
+.pdl0{padding-left:0px !important;}
+.mrl0{margin-left:0px !important;}
+.mrl0 .img-box{margin-left:0px !important;}
+.mrl0 .webuploader-container{margin-left:0px !important;}
+.pdl10{padding-left:10px !important;}
+.main-wrapper .table-responsive{overflow:hidden !important;}
+.radiogroup .form-check{margin-right:10px;}
+.radiogroup .form-check-label:after{content:"  " !important;}
+/*表格列表*/
+.searchbox{padding: 10px 0px 20px 0px;border-bottom:1px solid #f5f5f5;margin-bottom:20px;}
+.admin-table{border-collapse: collapse; border-spacing: 0px; width: 100%;border-top:none;}
+.admin-table tbody tr.selected td{background:#f8f9fa !important;}
+.table-checkbox{text-align: center;}
+.table-checkbox .form-check-input{float:none !important;}
+.admin-table .switch-check-unit{
+    text-align: center;
+    display: block;
+    line-height: 24px;
+    height: 24px;
+    margin: 0;
+    padding: 0;
+}
+.admin-table .switch-check-label{margin-bottom: 0;}
+.admin-table tbody td{padding: 0.6rem !important;}
+.fixed-table-body {min-height:100px;}
+.pagination-detail{display: inline-block;}
+.pagination-detail .btn-secondary{height: 20px;line-height: 20px;padding: 0 10px;}
+.float-left{float:left;}
+.float-right{float:right;}
+.input-word-aux{line-height: 3em;}
+/*添加内容*/
+.layui-laydate .layui-this {background-color: #556ee6!important;color: #fff!important;}
+.layui-laydate-header i:hover,.laydate-set-ym span:hover,.layui-laydate-footer span[lay-type=date],.layui-laydate .layui-laydate-footer span:hover{color: #556ee6!important;}
+.dselect-wrapper .dropdown-menu{z-index:1000000;}
+input[switch]+label:after{content:""!important;}
+/*字体图标(文件格式)*/
+i.icon-wenjianjia1,span.icon-wenjianjia1,div.icon-wenjianjia1{color: #FFD214  !important;}
+i.icon-doc,i.icon-docx,span.icon-doc,span.icon-docx,div.icon-doc,div.icon-docx{color: #374599  !important}
+i.icon-ppt,i.icon-pptx,span.icon-ppt,span.icon-pptx,div.icon-ppt,div.icon-pptx{color: rgb(243, 78, 25) !important;}
+i.icon-xls,i.icon-xlsx,span.icon-xls,span.icon-xlsx,div.icon-xls,div.icon-xlsx{color: rgb(32, 114, 69) !important;}
+i.icon-pdf,span.icon-pdf,div.icon-pdf{color:  rgb(220, 46, 27) !important;}
+i.icon-txt,span.icon-txt,div.icon-txt{color: #666 !important;}
+i.icon-zip,span.icon-zip,div.icon-zip{color:  rgb(166, 124, 82) !important;}
+i.icon-file,span.icon-file,div.icon-file{color: #3B83FD !important;}
+i.icon-ico,span.icon-ico,div.icon-ico{color:blue !important;}
+i.icon-jpeg,span.icon-jpeg,div.icon-jpeg{color:green !important;}
+i.icon-gif,span.icon-gif,div.icon-gif{color:#D9270A !important;}
+i.icon-png,span.icon-png,div.icon-png{color:rgb(134, 142, 233) !important;}
+i.icon-mp4,span.icon-mp4,div.icon-mp4{color:rgb(225, 74, 74) !important;}
+i.icon-mp3,span.icon-mp3,div.icon-mp3{color:#f76033  !important;}
+/*文档预览*/
+.previewdocbox hr {margin: 1rem 0;background-color: #999;border: 0;opacity: .2;}
+.previewdocbox hr:not([size]) {height: 2px !important;}
+.previewdocbox .previewcontent{line-height:25px;}
+.previewdocbox .previewcontent img,.previewdocbox .imgunit img{max-width:100%;}
+/*日期选择控件*/
+.datepicker table tr td .active.disabled, .datepicker table tr td span.active.active, .datepicker table tr td span.active:hover.active, .datepicker table tr td.active, .datepicker table tr td.active.disabled:hover, .datepicker table tr td.active:hover, .datepicker table tr td.selected, .datepicker table tr td.selected.disabled, .datepicker table tr td.selected.disabled:hover, .datepicker table tr td.selected:hover, .datepicker table tr td.today, .datepicker table tr td.today.disabled, .datepicker table tr td.today.disabled:hover, .datepicker table tr td.today:hover {
+    background-color: #556ee6 !important;
+    background-image: none !important;
+    -webkit-box-shadow: none !important;
+    box-shadow: none !important;
+    color: #fff !important;
+}
+/*颜色选择控件*/
+.sp-original-input-container .sp-add-on{width:40px !important;}
+.bootstrap-table .fixed-table-container .table thead th .th-inner {text-align:center !important;}
+/*对select2插件进行样式统一*/
+.select2-container--default .select2-selection--single .select2-selection__arrow{height:35px !important;}
+.select2-container .select2-selection--single{height:35px !important;border: 1px solid #ced4da !important;}
+.select2-container--default .select2-selection--single .select2-selection__rendered{line-height:35px !important;}

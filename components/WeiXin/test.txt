@@ -1,0 +1,8 @@
+<xml><ToUserName><![CDATA[gh_3f0c75671a45]]></ToUserName>
+<FromUserName><![CDATA[oreU150jp9jdMravU8S0vd8O5JwI]]></FromUserName>
+<CreateTime>1609915633</CreateTime>
+<MsgType><![CDATA[event]]></MsgType>
+<Event><![CDATA[SCAN]]></Event>
+<EventKey><![CDATA[wapdowndoc_407060]]></EventKey>
+<Ticket><![CDATA[gQFC8DwAAAAAAAAAAS5odHRwOi8vd2VpeGluLnFxLmNvbS9xLzAybzlZc1VkSkJjUkQxVkpuLU52Y0IAAgTtXPVfAwSAOgkA]]></Ticket>
+</xml>
